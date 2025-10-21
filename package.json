@@ -1,0 +1,23 @@
+{
+  "name": "mw-scalper-api-stub",
+  "version": "0.1.0",
+  "description": "MW-Scalper API stub (TypeScript, Express, WebSocket) - no auth - mock data",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc -p .",
+    "start:prod": "node dist/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "ws": "^8.13.0",
+    "csv-stringify": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/node": "^20.4.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.1.6"
+  }
+}
